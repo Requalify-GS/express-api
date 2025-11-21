@@ -1,0 +1,19 @@
+{
+  "name": "requalify-express",
+  "version": "1.0.0",
+  "description": "API para buscar vagas do LinkedIn",
+  "main": "server.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "linkedin-jobs-api": "^1.0.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
